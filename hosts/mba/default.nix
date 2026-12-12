@@ -1,19 +1,22 @@
 let
-  inputs = import ../npins;
+  inputs = import ../../npins;
 in
 { config, ... }:
 {
-  imports = [ (import ../darwin inputs) ];
+  imports = [ (import ../../darwin inputs) ];
   environment.darwinConfig = "${config.users.users.will.home}/Documents/Projects/dotfiles/hosts/mba.nix";
 
   users.users.will = {
     name = "will";
     home = "/Users/will";
+    openssh.authorizedKeys.keyFiles = [
+      ./id_ed25519.pub
+    ];
   };
 
   home-manager = {
     users.will = { pkgs, ... }: {
-      imports = [ (import ../home inputs) ];
+      imports = [ (import ../../home inputs) ];
       wb._3code.enable = false;
       wb.herdr.enable = true;
       wb.secrets.enable = true;

@@ -4,5 +4,5 @@ in
 {
   darwin.default = withPins (import ./darwin);
   home.default = withPins (import ./home);
-  hosts.mba = import ./hosts/mba.nix;
+  hosts.mba = import ./hosts/mba;
 }
