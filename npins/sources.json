@@ -1,18 +1,5 @@
 {
   "pins": {
-    "_3code": {
-      "type": "Git",
-      "repository": {
-        "type": "GitHub",
-        "owner": "capocasa",
-        "repo": "3code"
-      },
-      "branch": "main",
-      "submodules": false,
-      "revision": "48d4a7bac7a120afd6f5770655f270ccd305fbb3",
-      "url": "https://github.com/capocasa/3code/archive/48d4a7bac7a120afd6f5770655f270ccd305fbb3.tar.gz",
-      "hash": "sha256-M0nNovj5Vmr7wdBzt50zbC8D+DQUNYA4tmCqchSJt04="
-    },
     "agenix": {
       "type": "Git",
       "repository": {

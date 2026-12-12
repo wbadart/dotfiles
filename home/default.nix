@@ -8,7 +8,6 @@ inputs:
 {
   imports = [
     (import ./desktop inputs)
-    ./_3code.nix
     ./git.nix
     ./herdr.nix
     ./hledger.nix
@@ -36,8 +35,6 @@ inputs:
       ffmpeg
     ];
 
-    wb._3code.enable = lib.mkDefault true;
-
     programs.home-manager = {
       enable = true;
       path = lib.mkDefault "${inputs.home-manager}";
@@ -53,7 +50,6 @@ inputs:
             inherit (pkgs.stdenvNoCC.hostPlatform) system;
           }
         );
-        _3code = final.callPackage (import ../packages/_3code.nix inputs) { };
       })
     ];
 
