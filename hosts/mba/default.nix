@@ -20,7 +20,6 @@ in
       wb._3code.enable = false;
       wb.herdr.enable = true;
       wb.secrets.enable = true;
-      wb.brave.disable = true;
       home.sessionSearchVariables.MANPATH = [
         "${pkgs.nix.man}/share/man"
       ];
