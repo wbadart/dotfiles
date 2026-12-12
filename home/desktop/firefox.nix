@@ -18,7 +18,7 @@ in
   config = lib.mkIf (!cfg.disable) {
     programs.firefox = {
       enable = true;
-      package = pkgs.stable.firefox; # more likely to already be cached than pkgs.firefox
+      package = pkgs.firefox-bin;
     };
   };
 }

@@ -56,5 +56,12 @@ inputs:
         _3code = final.callPackage (import ../packages/_3code.nix inputs) { };
       })
     ];
+
+    nixpkgs.config.allowUnfreePredicate =
+      pkg:
+      builtins.elem (lib.getName pkg) [
+        "firefox-bin"
+        "firefox-bin-unwrapped"
+      ];
   };
 }
