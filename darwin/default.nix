@@ -9,5 +9,8 @@ inputs:
   nix.nixPath = [ { nixpkgs = "${pkgs}"; } ];
   nix.channel.enable = false;
   nixpkgs.config.allowUnfree = lib.mkDefault true;
-  security.pam.services.sudo_local.touchIdAuth = lib.mkDefault true;
+  security.pam.services.sudo_local = {
+    reattach = lib.mkDefault true;
+    touchIdAuth = lib.mkDefault true;
+  };
 }
