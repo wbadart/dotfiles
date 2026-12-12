@@ -18,6 +18,9 @@ in
     programs.pi-coding-agent = {
       enable = true;
       configDir = "${config.xdg.configHome}/pi/agent";
+      settings = {
+        tuiMode = "regular";
+      };
     };
 
     programs.tmux.extraConfig = ''
