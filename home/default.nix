@@ -50,6 +50,10 @@ inputs:
             inherit (pkgs.stdenvNoCC.hostPlatform) system;
           }
         );
+        local = final.lib.packagesFromDirectoryRecursive {
+          inherit (final) callPackage;
+          directory = ../packages;
+        };
       })
     ];
 

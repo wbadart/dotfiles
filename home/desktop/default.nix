@@ -3,14 +3,10 @@ inputs:
 {
   imports = [
     (import ./calibre.nix inputs)
-    ./InstantSpaceSwitcher
-    ./brave.nix
     ./firefox.nix
     ./ghostty.nix
-    ./kdeconnect
     ./keepass.nix
     ./rectangle.nix
-    ./signal
   ];
 
   options.wb.desktop.disable =

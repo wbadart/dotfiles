@@ -19,6 +19,14 @@ in
       imports = [ (import ../../home inputs) ];
       wb.herdr.enable = true;
       wb.secrets.enable = true;
+      home.packages = with pkgs; with local; [
+        InstantSpaceSwitcher
+        brave
+        freecad-bin
+        kdeconnect
+        openscad
+        signal-desktop
+      ];
       home.sessionSearchVariables.MANPATH = [
         "${pkgs.nix.man}/share/man"
       ];
