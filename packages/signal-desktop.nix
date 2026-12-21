@@ -5,11 +5,11 @@
   undmg,
 }:
 stdenvNoCC.mkDerivation (self: {
-  version = "8.39.1";
+  version = "8.39.3";
   pname = "signal-desktop-bin";
   src = fetchurl {
     url = "https://updates.signal.org/desktop/signal-desktop-mac-universal-${self.version}.dmg";
-    hash = "sha256:0byqpbhb99gajvs215sivhgyaf0f30mywp4spnwqgfcxmg662mvx";
+    hash = "sha256:17wn1ffh7ncmracsazhjny241wn4yxzzga7g6qgdbdpj1kfksxwq";
   };
   sourceRoot = ".";
   nativeBuildInputs = [ undmg ];
