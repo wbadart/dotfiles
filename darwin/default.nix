@@ -5,7 +5,7 @@ inputs:
     ./sshd.nix
     "${inputs.home-manager}/nix-darwin"
   ];
-  home-manager.backupFileExtension = lib.mkDefault ".bak";
+  home-manager.backupFileExtension = lib.mkDefault "bak";
   nix.nixPath = [ { nixpkgs = "${pkgs}"; } ];
   nix.channel.enable = false;
   nixpkgs.config.allowUnfree = lib.mkDefault true;
