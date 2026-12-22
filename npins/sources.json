@@ -40,9 +40,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "3c830b3ed879d0919da958ec9f3e30ab54e736bc",
-      "url": "https://github.com/nix-community/home-manager/archive/3c830b3ed879d0919da958ec9f3e30ab54e736bc.tar.gz",
-      "hash": "sha256-vsrt3LMW0FZYh1oYJD2IWq3IHsS3ec9Js1DhaBrWd3U="
+      "revision": "2bceff1495c3d01fd16f646361c7916b4c1a577c",
+      "url": "https://github.com/nix-community/home-manager/archive/2bceff1495c3d01fd16f646361c7916b4c1a577c.tar.gz",
+      "hash": "sha256-k43TF/UcOVGea9bDjoanhevvhwjc2xe+JACCdN8cMys="
     },
     "nix-darwin": {
       "type": "Git",
@@ -68,8 +68,8 @@
       "type": "Channel",
       "name": "nixos-26.05",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.16147.048a61b1bf7f/nixexprs.tar.xz",
-      "hash": "sha256-QR8u5FJ4XVs3j0rjf4Rxvz5QCF3jckwu717IXJZtna8="
+      "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.16219.d2459b10f99a/nixexprs.tar.xz",
+      "hash": "sha256-xUqZotkV4NBYjNU878x82/ptmEITZUkX3MWHIJBOuKo="
     }
   },
   "version": 8
