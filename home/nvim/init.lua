@@ -14,20 +14,21 @@ vim.keymap.set('n', '<C-p>', fzf.global, { desc = 'global' })
 -- Search
 -- ==========
 vim.keymap.set('n', '<Esc>', ':noh<CR>')
-vim.opt.ignorecase = true
-vim.opt.smartcase = true
-vim.opt.wildmenu = true
+vim.o.ignorecase = true
+vim.o.smartcase = true
+vim.o.wildmenu = true
 
 -- Appearance
 -- ==========
 vim.cmd.colorscheme 'catppuccin'
-vim.opt.cursorline = true
-vim.opt.number = true
-vim.opt.relativenumber = true
-vim.opt.scrolloff = 3
+vim.o.cursorline = true
+vim.o.number = true
+vim.o.relativenumber = true
+vim.o.scrolloff = 3
+vim.o.winborder = 'rounded'
 
-vim.opt.expandtab = true
-vim.opt.smarttab = true
+vim.o.expandtab = true
+vim.o.smarttab = true
 
 local ts = require 'nvim-treesitter'
 vim.cmd 'syntax off'

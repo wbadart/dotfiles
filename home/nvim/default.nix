@@ -13,6 +13,7 @@ in
     ./modules/lua
     ./modules/misc
     ./modules/nix
+    ./modules/ocaml
     ./modules/orgmode.nix
   ];
 
