@@ -50,12 +50,9 @@ inputs:
             inherit (pkgs.stdenvNoCC.hostPlatform) system;
           }
         );
-        local = final.lib.packagesFromDirectoryRecursive {
-          inherit (final) callPackage;
-          directory = ../packages;
-        };
       })
-    ];
+    ]
+    ++ import ../nixpkgs/overlays.nix;
 
     nixpkgs.config.allowUnfreePredicate =
       pkg:

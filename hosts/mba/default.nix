@@ -19,7 +19,7 @@ in
       imports = [ (import ../../home inputs) ];
       wb.herdr.enable = true;
       wb.secrets.enable = true;
-      home.packages = with pkgs; with local; [
+      home.packages = with pkgs; [
         InstantSpaceSwitcher
         brave
         freecad-bin
