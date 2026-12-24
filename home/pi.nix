@@ -19,6 +19,8 @@ in
       enable = true;
       configDir = "${config.xdg.configHome}/pi/agent";
       settings = {
+        defaultProvider = "anthropic";
+        defaultModel = "claude-sonnet-5-6";
         tuiMode = "regular";
       };
     };
