@@ -51,6 +51,7 @@ in
         vim-repeat
         vim-surround
         vim-unimpaired
+        which-key-nvim
 
         (pkgs.vimUtils.buildVimPlugin {
           name = "auto-dark-mode.nvim";
