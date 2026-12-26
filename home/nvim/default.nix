@@ -15,6 +15,7 @@ in
     ./modules/nix
     ./modules/ocaml
     ./modules/orgmode.nix
+    ./modules/rocq.nix
   ];
 
   options.wb.neovim.disable =
@@ -36,7 +37,7 @@ in
       viAlias = true;
       vimAlias = true;
       vimdiffAlias = true;
-      withPython3 = false;
+      withPython3 = lib.mkDefault false;
       withRuby = false;
 
       plugins = with pkgs.vimPlugins; [
