@@ -14,7 +14,6 @@ in
 {
   config = lib.mkIf (!cfg.disable) {
     programs.neovim = {
-      withPython3 = true;
       plugins = with pkgs.vimPlugins; [
         coq-lsp-nvim
       ];
