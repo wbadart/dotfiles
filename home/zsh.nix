@@ -4,9 +4,6 @@
   pkgs,
   ...
 }:
-let
-  ifSecrets = x: lib.mkIf config.wb.secrets.enable x;
-in
 {
   options.programs.zsh.wb.doProfile =
     let
@@ -32,7 +29,6 @@ in
         dotDir = "${config.xdg.configHome}/zsh";
         enableCompletion = true;
         enableVteIntegration = true;
-        envExtra = ifSecrets ". ${config.age.secrets.env.path}";
         history.append = true;
         history.share = false;
         syntaxHighlighting.enable = true;
@@ -125,9 +121,5 @@ in
       programs.jqp.enable = true;
       programs.ripgrep.enable = true;
       programs.zoxide.enable = true;
-
-      age.secrets = ifSecrets {
-        env.file = ../secrets/env.age;
-      };
     };
 }

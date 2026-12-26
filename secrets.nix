@@ -6,6 +6,7 @@ let
 in
 {
   "secrets/ALPHAVANTAGE_API_KEY.age".publicKeys = me;
-  "secrets/env.age".publicKeys = me;
   "secrets/calibre-drm.tar.age".publicKeys = me;
+  "secrets/anthropic.key.age".publicKeys = me;
+  "secrets/openrouter.key.age".publicKeys = me;
 }
