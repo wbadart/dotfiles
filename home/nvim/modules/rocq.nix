@@ -16,6 +16,15 @@ in
     programs.neovim = {
       plugins = with pkgs.vimPlugins; [
         coq-lsp-nvim
+        (pkgs.vimUtils.buildVimPlugin {
+          name = "coq-syntax";
+          src = pkgs.fetchFromGitHub {
+            repo = "coq-syntax";
+            owner = "vim-scripts";
+            rev = "master";
+            sha256 = "sha256-uL2RWS7uyHr0I+QxJlU+/9rG+hBn0SBB1jh0IO7uhww=";
+          };
+        })
       ];
       initLua = ''
         vim.cmd [[
@@ -27,6 +36,13 @@ in
             cmd = { 'coq-lsp', '--ocamlpath', '${ocamlSiteLib}' },
           },
         }
+        vim.api.nvim_create_autocmd('FileType', {
+          pattern = { 'coq' },
+          callback = function()
+            vim.o.shiftwidth = 2
+            vim.cmd 'syntax on'
+          end,
+        })
       '';
     };
     home.packages = with coqPkgs; [
