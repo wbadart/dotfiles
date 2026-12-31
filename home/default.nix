@@ -32,6 +32,7 @@ inputs:
 
     home.packages = with pkgs; [
       ffmpeg
+      python3
     ];
 
     programs.home-manager = {

@@ -15,10 +15,13 @@ pkgs.mkShell {
     agenix.agenix
     home-manager.home-manager
     nix-darwin.darwin-rebuild
+    pkgs.age
+    pkgs.npins
   ]
-  ++ (with pkgs; [
-    age
-    npins
-    (callPackage ./scripts/update-signal.nix { })
-  ]);
+  ++ builtins.attrValues (
+    pkgs.lib.packagesFromDirectoryRecursive {
+      inherit (pkgs) callPackage;
+      directory = ./scripts;
+    }
+  );
 }
