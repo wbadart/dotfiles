@@ -10,7 +10,7 @@ in
     name = "will";
     home = "/Users/will";
     openssh.authorizedKeys.keyFiles = [
-      ./id_ed25519.pub
+      ./id_ecdsa.pub
     ];
   };
 
