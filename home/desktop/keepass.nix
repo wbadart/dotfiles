@@ -23,6 +23,10 @@ in
           Enabled = true;
           UpdateBinaryPath = false; # see man page
         };
+        SSHAgent = {
+          Enabled = true;
+          UseOpenSSH = true;
+        };
       };
     };
   };
