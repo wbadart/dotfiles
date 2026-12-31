@@ -28,7 +28,6 @@ inputs:
 
   config = {
     xdg.enable = true;
-    xdg.autostart.enable = true;
     home.preferXdgDirectories = true;
 
     home.packages = with pkgs; [

@@ -18,7 +18,6 @@ in
   config = lib.mkIf (!cfg.disable) {
     programs.keepassxc = {
       enable = true;
-      autostart = true;
       settings = {
         Browser = {
           Enabled = true;
