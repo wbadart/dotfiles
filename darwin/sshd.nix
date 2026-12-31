@@ -18,6 +18,12 @@ in
     enable = true;
     extraConfig = ''
       AuthenticationMethods publickey
+      KbdInteractiveAuthentication no
+      PasswordAuthentication no
+      PubkeyAuthentication yes
+
+      PermitEmptyPasswords no
+      PermitRootLogin no
     '';
   };
   # TODO: users.users.*.authorizedKeys
