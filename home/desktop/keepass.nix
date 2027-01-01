@@ -27,6 +27,21 @@ in
           Enabled = true;
           UseOpenSSH = true;
         };
+        GUI = {
+          LaunchAtStartup = true;
+          MinimizeToTray = true;
+          MinimizeOnStartup = true;
+          ShowExpiredEntriesOnDatabaseUnlock = false;
+          ShowTrayIcon = true;
+        };
+        Security = {
+          IconDownloadFallback = true;
+          LockDatabaseIdle = true;
+          LockDatabaseIdleSeconds = 3600;
+          LockDatabaseOnUserSwitch = true;
+          LockDatabaseScreenLock = true;
+          QuickUnlock = true;
+        };
       };
     };
   };
